@@ -1,0 +1,4 @@
+view/InterfaceImpostometro.class
+model/Contribuicao.class
+model/SingletonImpostometro.class
+main/MainTeste.class
